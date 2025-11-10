@@ -89,10 +89,12 @@
       <a class="btn" href="https://Samurai-Saudi.com" target="_blank" rel="noopener">Our Website</a>
       <a class="btn" href="https://www.instagram.com/samurai.saudi/?next=%2F" target="_blank" rel="noopener">Our Instagram</a>
       <a class="btn" href="https://snapchat.com/t/0WFFvhq2" target="_blank" rel="noopener">Our Snapchat</a>
-      <a class="btn" href="https://www.tiktok.com/@samurai.saudi" target="_blank" rel="noopener">Our Tiktok</a>
+      <a class="btn" href="https://www.tiktok.com/@samurai.saudi" target="_blank" rel="noopener">Our Tiktok</a><img width="308" height="366" alt="logo" src="https://github.com/user-attachments/assets/e300f247-385c-42fe-9717-a383c58e68ce" />
+
     </nav>
 
     <footer>© Samurai</footer>
   </main>
 </body>
 </html>
+![Uploading logo.png…]()
